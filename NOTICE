@@ -1,0 +1,9 @@
+priorauth-sdk
+Copyright 2026 Peerbits
+
+This product includes software developed for the Peerbits HealthTech Open Source initiative.
+
+HL7, FHIR, and Da Vinci names and specifications remain subject to their respective owners' terms. X12 code systems and work products are copyrighted by X12. CPT is copyrighted by the American Medical Association. Other terminologies referenced by FHIR payloads may have separate license requirements.
+
+No third-party terminology table is redistributed by this package. See docs/TERMINOLOGY.md.
+

@@ -1,0 +1,101 @@
+{
+  "bundle_identifier": {
+    "system": "urn:example:transactions",
+    "value": "synthetic-submit-001"
+  },
+  "claim_identifier": {
+    "system": "urn:example:claims",
+    "value": "synthetic-claim-001"
+  },
+  "claim_full_url": "urn:uuid:synthetic-claim-001",
+  "created": "2026-08-10T10:00:00Z",
+  "patient_ref": {"reference": "urn:uuid:synthetic-patient-001"},
+  "insurer_ref": {"reference": "urn:uuid:synthetic-insurer-001"},
+  "provider_ref": {"reference": "urn:uuid:synthetic-provider-001"},
+  "coverage_ref": {"reference": "urn:uuid:synthetic-coverage-001"},
+  "priority": "normal",
+  "items": [
+    {
+      "sequence": 1,
+      "product_or_service": {
+        "coding": [
+          {
+            "system": "http://example.org/synthetic/procedures",
+            "code": "SYNTHETIC-SERVICE"
+          }
+        ]
+      },
+      "quantity": {"value": 1},
+      "supporting_info_sequence": [1]
+    }
+  ],
+  "diagnoses": [
+    {
+      "sequence": 1,
+      "diagnosis": {
+        "coding": [
+          {
+            "system": "http://example.org/synthetic/diagnoses",
+            "code": "SYNTHETIC-DIAGNOSIS"
+          }
+        ]
+      }
+    }
+  ],
+  "supporting_info": [
+    {
+      "sequence": 1,
+      "category": {
+        "coding": [
+          {
+            "system": "http://hl7.org/fhir/us/davinci-pas/CodeSystem/PASTempCodes",
+            "code": "additionalInformation"
+          }
+        ]
+      },
+      "value_reference": {"reference": "urn:uuid:synthetic-document-001"}
+    }
+  ],
+  "resources": [
+    {
+      "fullUrl": "urn:uuid:synthetic-patient-001",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "synthetic-patient-001"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:synthetic-insurer-001",
+      "resource": {
+        "resourceType": "Organization",
+        "id": "synthetic-insurer-001"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:synthetic-provider-001",
+      "resource": {
+        "resourceType": "Organization",
+        "id": "synthetic-provider-001"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:synthetic-coverage-001",
+      "resource": {
+        "resourceType": "Coverage",
+        "id": "synthetic-coverage-001",
+        "status": "active",
+        "beneficiary": {"reference": "urn:uuid:synthetic-patient-001"},
+        "payor": [{"reference": "urn:uuid:synthetic-insurer-001"}]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:synthetic-document-001",
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "synthetic-document-001",
+        "status": "current"
+      }
+    }
+  ]
+}
+
