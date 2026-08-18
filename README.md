@@ -94,7 +94,10 @@ python -m pip install -e ".[dev]"
 
 Requirements: Git and Python 3.10 or newer.
 
-## 4. Quick Start
+## 4. Demo and Quick Start
+
+[Peerbits HealthTech - PriorAuth-SDK Demo](https://healthcare.peerbits.com/demo/priorauth)
+
 
 The builder accepts a simplified typed request plus the lightweight FHIR resources referenced by the Claim. All identifiers below are invented.
 
